@@ -1,0 +1,47 @@
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: #fff8ed;
+  color: #49301e;
+  text-align: center;
+}
+
+header {
+  background: #57351e;
+  color: white;
+  padding: 30px;
+}
+
+nav {
+  background: #8b5a2b;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 40px 15px;
+}
+
+#home {
+  background: #f5dfb5;
+}
+
+.product {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 350px;
+  border-radius: 15px;
+}
+
+footer {
+  background: #57351e;
+  color: white;
+  padding: 20px;
+}
